@@ -3,7 +3,7 @@ Computer Science Undergraduate @ City St George's
 
 Interested in creative coding projects - currently learning C++ 
 
-Check out my most recent project ! 
-[Expense Manager](https://github.com/esmae1/ExpenseManager)
+Currently building a photobooth + live photo editing software
+[Expense Manager](https://github.com/esmae1/atelier)
 
-reach me @ (https://www.linkedin.com/in/esmaerdel/)
+Reach me @ (https://www.linkedin.com/in/esmaerdel/)
